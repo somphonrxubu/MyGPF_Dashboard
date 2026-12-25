@@ -1,6 +1,6 @@
 {
-"name": "My GPF - กองทุน กบข.",
-"short_name": "My GPF",
+"name": "Wealth X GPF",
+"short_name": "Wealth X GPF",
 "start_url": "./index.html",
 "scope": "./",
 "display": "standalone",
@@ -8,12 +8,12 @@
 "theme_color": "#181A20",
 "icons": [
 {
-"src": "https://raw.githubusercontent.com/somphonrxubu/MyGPF_Dashboard/refs/heads/main/MyGPF_icon.png",
+"src": "https://raw.githubusercontent.com/somphonrxubu/MyGPF_Dashboard/refs/heads/main/WealthX_GPF.png",
 "sizes": "192x192",
 "type": "image/png"
 },
 {
-"src": "https://raw.githubusercontent.com/somphonrxubu/MyGPF_Dashboard/refs/heads/main/MyGPF_icon.png",
+"src": "https://raw.githubusercontent.com/somphonrxubu/MyGPF_Dashboard/refs/heads/main/WealthX_GPF.png",
 "sizes": "512x512",
 "type": "image/png"
 }
